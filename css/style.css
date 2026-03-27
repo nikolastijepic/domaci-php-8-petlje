@@ -1,0 +1,12 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.hero {
+	background-image: url(../images/hero/hero-bg.jpg);
+	background-size: cover;
+	background-position: center;
+	height: 70vh;
+}
